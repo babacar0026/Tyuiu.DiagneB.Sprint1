@@ -8,6 +8,6 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj" />
+    <ProjectReference Include="../Tyuiu.DiagneB.Sprint1.Task1.V29.Lib/Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj" />
   </ItemGroup>
 </Project>
