@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Tyuiu.DiagneB.Sprint1.Task1.V29.Test</RootNamespace>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj" />
+  </ItemGroup>
+
+</Project>
