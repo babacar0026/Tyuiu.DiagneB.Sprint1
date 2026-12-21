@@ -5,7 +5,7 @@ namespace Tyuiu.DiagneB.Sprint1.Task2.V21.Lib
 {
     public class DataService : ISprint1Task2V21
     {
-        public double Calculate(double a, double b)
+        public int Calculate(int a, int b)
         {
             return a * b;
         }

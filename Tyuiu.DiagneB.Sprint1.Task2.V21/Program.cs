@@ -34,10 +34,10 @@ namespace Tyuiu.DiagneB.Sprint1.Task2.V21
             Console.WriteLine("***************************************************************************");
 
             Console.Write("Введите длину первой стороны прямоугольника: ");
-            double a = double.Parse(Console.ReadLine());
+            int a = int.Parse(Console.ReadLine());
 
             Console.Write("Введите длину второй стороны прямоугольника: ");
-            double b = double.Parse(Console.ReadLine());
+            int b = int.Parse(Console.ReadLine());
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
