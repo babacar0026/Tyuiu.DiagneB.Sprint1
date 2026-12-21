@@ -13,6 +13,6 @@
     <PackageReference Include="MSTest.TestFramework" Version="3.1.1" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="../Tyuiu.DiagneB.Sprint1.Task1.V29.Lib/Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj" />
   </ItemGroup>
 </Project>
