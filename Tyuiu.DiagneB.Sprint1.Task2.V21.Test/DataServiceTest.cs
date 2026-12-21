@@ -10,10 +10,10 @@ namespace Tyuiu.DiagneB.Sprint1.Task2.V21.Test
         public void ValidCalculation()
         {
             DataService ds = new DataService();
-            int a = 5;
-            int b = 7;
-            int res = ds.Calculate(a, b);
-            int expected = 35;
+            double a = 5;
+            double b = 7;
+            double res = ds.Calculate(a, b);
+            double expected = 35;
             Assert.AreEqual(expected, res);
         }
     }
