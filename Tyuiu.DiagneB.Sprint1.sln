@@ -8,11 +8,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task0.V29.Test", "Tyuiu.DiagneB.Sprint1.Task0.V29.Test\Tyuiu.DiagneB.Sprint1.Task0.V29.Test.csproj", "{E88321ED-8A24-42B3-89AC-212F57381180}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29", "Task1\Tyuiu.DiagneB.Sprint1.Task1.V29\Tyuiu.DiagneB.Sprint1.Task1.V29.csproj", "{E2E3A1B0-4C5D-6E7F-8A9B-0C1D2E3F4A5B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29", "Tyuiu.DiagneB.Sprint1.Task1.V29\Tyuiu.DiagneB.Sprint1.Task1.V29.csproj", "{E2E3A1B0-4C5D-6E7F-8A9B-0C1D2E3F4A5B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29.Lib", "Task1\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj", "{F3E4D5C6-B7A8-9D0E-1F2A-3B4C5D6E7F8A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29.Lib", "Tyuiu.DiagneB.Sprint1.Task1.V29.Lib\Tyuiu.DiagneB.Sprint1.Task1.V29.Lib.csproj", "{F3E4D5C6-B7A8-9D0E-1F2A-3B4C5D6E7F8A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29.Test", "Task1\Tyuiu.DiagneB.Sprint1.Task1.V29.Test\Tyuiu.DiagneB.Sprint1.Task1.V29.Test.csproj", "{A4B5C6D7-E8F9-0A1B-2C3D-4E5F6A7B8C9D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.DiagneB.Sprint1.Task1.V29.Test", "Tyuiu.DiagneB.Sprint1.Task1.V29.Test\Tyuiu.DiagneB.Sprint1.Task1.V29.Test.csproj", "{A4B5C6D7-E8F9-0A1B-2C3D-4E5F6A7B8C9D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
