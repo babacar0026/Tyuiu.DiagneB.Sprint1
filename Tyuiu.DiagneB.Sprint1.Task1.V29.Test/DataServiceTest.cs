@@ -7,15 +7,14 @@ namespace Tyuiu.DiagneB.Sprint1.Task1.V29.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidCalculation()
+        public void ValidExpression()
         {
             DataService ds = new DataService();
-            double a = 2;
-            double b = 3;
-            double c = 4;
-            double res = ds.Calculate(a, b, c);
-            double expected = 2 * 3 * 4 / (2 + 3 + 4);
-            Assert.AreEqual(expected, res);
+            double a = 1;
+            double b = 2;
+            double c = 3;
+            var res = ds.Calculate(a, b, c);
+            Assert.AreEqual(1, res);
         }
     }
 }

@@ -5,9 +5,9 @@ namespace Tyuiu.DiagneB.Sprint1.Task5.V7.Lib
 {
     public class DataService : ISprint1Task5V7
     {
-        public double Calculate(double f)
+        public int AngleToHoursMinutes(double f)
         {
-            return f / 30.0;
+            return (int)(f / 30);
         }
     }
 }

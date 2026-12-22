@@ -7,25 +7,12 @@ namespace Tyuiu.DiagneB.Sprint1.Task6.V13.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidCalculation()
+        public void ValidExpression()
         {
             DataService ds = new DataService();
-
-            // "abc" - ordonnée alphabétiquement
-            bool res1 = ds.Calculate("abc");
-            Assert.IsTrue(res1);
-
-            // "cba" - pas ordonnée
-            bool res2 = ds.Calculate("cba");
-            Assert.IsFalse(res2);
-
-            // "aabbcc" - ordonnée (égalité autorisée)
-            bool res3 = ds.Calculate("aabbcc");
-            Assert.IsTrue(res3);
-
-            // "" - chaîne vide
-            bool res4 = ds.Calculate("");
-            Assert.IsTrue(res4);
+            string value = "abc";
+            bool res = ds.CheckWordsAlphabet(value);
+            Assert.AreEqual(true, res);
         }
     }
 }

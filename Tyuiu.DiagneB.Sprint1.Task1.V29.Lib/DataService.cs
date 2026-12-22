@@ -1,4 +1,3 @@
-using System;
 using tyuiu.cources.programming.interfaces.Sprint1;
 
 namespace Tyuiu.DiagneB.Sprint1.Task1.V29.Lib

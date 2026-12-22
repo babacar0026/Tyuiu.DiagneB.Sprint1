@@ -5,31 +5,17 @@ namespace Tyuiu.DiagneB.Sprint1.Task3.V17.Lib
 {
     public class DataService : ISprint1Task3V17
     {
-        public bool Calculate(double value)
+        public bool ZeroCheck(double number)
         {
-            string str = value.ToString();
-            int dotIndex = str.IndexOf(',');
-            if (dotIndex == -1)
-            {
-                dotIndex = str.IndexOf('.');
-            }
-            if (dotIndex == -1)
-            {
-                return false;
-            }
-            string fracPart = str.Substring(dotIndex + 1);
-            if (fracPart.Length < 3)
-            {
-                return false;
-            }
-            for (int i = 0; i < 3; i++)
-            {
-                if (fracPart[i] == '0')
-                {
-                    return true;
-                }
-            }
-            return false;
+            number = Math.Abs(number);
+            int intPart = (int)number;
+            double frac = number - intPart;
+
+            int d1 = (int)(frac * 10) % 10;
+            int d2 = (int)(frac * 100) % 10;
+            int d3 = (int)(frac * 1000) % 10;
+
+            return (d1 == 0) || (d2 == 0) || (d3 == 0);
         }
     }
 }

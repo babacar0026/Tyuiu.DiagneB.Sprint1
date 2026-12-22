@@ -7,13 +7,12 @@ namespace Tyuiu.DiagneB.Sprint1.Task5.V7.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidCalculation()
+        public void ValidExpression()
         {
             DataService ds = new DataService();
             double f = 90;
-            double res = ds.Calculate(f);
-            double expected = 3.0;
-            Assert.AreEqual(expected, res);
+            int res = ds.AngleToHoursMinutes(f);
+            Assert.AreEqual(3, res);
         }
     }
 }

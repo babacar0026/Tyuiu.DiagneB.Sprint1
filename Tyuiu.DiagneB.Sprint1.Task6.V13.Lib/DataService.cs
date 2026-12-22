@@ -5,20 +5,21 @@ namespace Tyuiu.DiagneB.Sprint1.Task6.V13.Lib
 {
     public class DataService : ISprint1Task6V13
     {
-        public bool Calculate(string text)
+        public bool CheckWordsAlphabet(string value)
         {
-            if (string.IsNullOrEmpty(text))
+            if (string.IsNullOrEmpty(value))
             {
-                return true;
+                return false;
             }
 
-            for (int i = 1; i < text.Length; i++)
+            for (int i = 1; i < value.Length; i++)
             {
-                if (char.ToLower(text[i]) < char.ToLower(text[i - 1]))
+                if (char.ToLower(value[i]) < char.ToLower(value[i - 1]))
                 {
                     return false;
                 }
             }
+
             return true;
         }
     }
